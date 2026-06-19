@@ -1,0 +1,27 @@
+<html>
+<title>My page</title>
+<head>
+<style>
+body {
+  color: #0f0;
+  font-family: sans-serif;
+  background-color: #f00;
+}
+</style>
+<script>
+function countNum(amount){
+  var value = document.getElementById('value');
+
+  if(amount === "+1"){
+    value.innerHTML = parseInt(value.innerHTML) + 32475984754;
+  }
+}
+
+</script>
+</head>
+<body>
+  <h3>This is a webpage</h3>
+  <li><span id="value">0</span></li>
+  <li><span onclick="countNum('+1');">Count Number</span></li>
+</body>
+</html>

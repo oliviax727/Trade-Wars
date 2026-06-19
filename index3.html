@@ -1,0 +1,2277 @@
+<html>
+  <head>
+    <link href="gold.png" sizes="16x16" rel="icon"/>
+    <title>Oliver's Gold Merchant Game</title>
+    <style>
+
+    #container #music{
+      display: block;
+    }
+
+      body {
+        margin: 0px;
+        background: #afa;
+      }
+
+      #container {
+        margin: auto;
+        width: 900px;
+        background-color: black;
+        font-family: avenir, sans-serif;
+      }
+
+      #container #header {
+        background-color: #00f;
+        padding: 10px;
+        color: #ff0;
+        border: 10px solid #00f;
+        border-bottom-right-radius: 10px;
+        border-bottom-left-radius: 10px;
+      }
+
+      #container #header h1 {
+        font-weight: 100;
+        text-shadow: 3px 3px 3px #777;
+      }
+
+      #container #main #pages {
+       color: black;
+      }
+
+      #container #main #pages ul {
+        list-style: none;
+        padding: 5px
+      }
+
+      #container #main #pages li {
+        display: inline;
+        text-decoration: none;
+        margin-right: 9px;
+        font-weight: bold;
+      }
+
+      #container #main #pages a {
+        color: #222;
+        text-decoration: none;
+        padding: 5px;
+        background-color: gold;
+        border: 2px solid #333;
+        border-radius: 10px;
+      }
+
+      #container #main #pages #loc #audio a {
+        color: #222;
+        text-decoration: none;
+        padding: 5px;
+        background-color: yellow;
+        border: 2px solid #333;
+        border-radius: 10px;
+      }
+
+      #container #main #pages #loc a {
+        color: #222;
+        text-decoration: none;
+        padding: 5px;
+        background-color: green;
+        border: 2px solid #333;
+        border-radius: 10px;
+      }
+
+      #container #menu {
+        color: #55f;
+        font-weight: bolder;
+      }
+
+      #container #menu ul {
+        list-style: none;
+        padding: 10px;
+      }
+
+      #container #menu li {
+        display: inline;
+        padding: -10px;
+        margin-right: 5px;
+      }
+
+      #container #menu a {
+        color: #aaa;
+        text-decoration: none;
+        padding: 10px;
+        background-color: #333;
+        border: 10px solid #333;
+        border-radius: 10px;
+      }
+
+
+      #container #main {
+        background-color: #00f;
+        padding: 20px;
+        border: 10px solid #00f;
+        border-radius: 10px;
+        color: #ff0;
+      }
+
+      #container #main #items1 ul {
+        list-style: none;
+        padding: 10px
+      }
+
+      #container #main #items1 li {
+        display: inline;
+        padding: -10px;
+        margin-right: 5px;
+        color: #440;
+        font-weight: bolder;
+      }
+
+      #container #main #items1 a {
+        color: #aaa;
+        text-decoration: none;
+        padding: 10px;
+        background-color: #440;
+        border: 2px solid #333;
+        border-radius: 10px;
+      }
+
+      #container #main #items2 ul {
+        list-style: none;
+        padding: 10px
+      }
+
+      #container #main #items2 li {
+        display: inline;
+        padding: -10px;
+        margin-right: 5px;
+        color: #999;
+        font-weight: bolder;
+      }
+
+      #container #main #items2 a {
+        color: #222;
+        text-decoration: none;
+        padding: 10px;
+        background-color: #999;
+        border: 2px solid #333;
+        border-radius: 10px;
+      }
+
+      #container #main #items3 ul {
+        list-style: none;
+        padding: 10px
+      }
+
+      #container #main #items3 li {
+        display: inline;
+        padding: -10px;
+        margin-right: 5px;
+        color: #880;
+        font-weight: bolder;
+      }
+
+      #container #main #items3 a {
+        color: #aaa;
+        text-decoration: none;
+        padding: 10px;
+        background-color: #880;
+        border: 2px solid #333;
+        border-radius: 10px;
+      }
+
+      #container #main #items4 ul {
+        list-style: none;
+        padding: 10px
+      }
+
+      #container #main #items4 li {
+        display: inline;
+        padding: -10px;
+        margin-right: 5px;
+        color: #eee;
+        font-weight: bolder;
+      }
+
+      #container #main #items4 a {
+        color: #222;
+        text-decoration: none;
+        padding: 10px;
+        background-color: #eee;
+        border: 2px solid #333;
+        border-radius: 10px;
+      }
+
+      #container #main #items5 ul {
+        list-style: none;
+        padding: 10px
+      }
+
+      #container #main #items5 li {
+        display: inline;
+        padding: -10px;
+        margin-right: 5px;
+        color: #88f;
+        font-weight: bolder;
+      }
+
+      #container #main #items5 a {
+        color: #222;
+        text-decoration: none;
+        padding: 10px;
+        background-color: #88f;
+        border: 2px solid #333;
+        border-radius: 10px;
+      }
+
+      #container #main #items6 ul {
+        list-style: none;
+        padding: 10px
+      }
+
+      #container #main #items6 li {
+        display: inline;
+        padding: -10px;
+        margin-right: 5px;
+        color: #0f0;
+        font-weight: bolder;
+      }
+
+      #container #main #items6 a {
+        color: #222;
+        text-decoration: none;
+        padding: 10px;
+        background-color: #0f0;
+        border: 2px solid #333;
+        border-radius: 10px;
+      }
+
+      #container #main #ghide1 {
+        display: none;
+      }
+      #container #main #ghide2 {
+        display: none;
+      }
+      #container #main #ghide3 {
+        display: none;
+      }
+      #container #main #ghide4 {
+        display: none;
+      }
+      #container #main #ghide5 {
+        display: none;
+      }
+      #container #main #ghide6 {
+        display: none;
+      }
+      #container #main #ghide7 {
+        display: none;
+      }
+      #container #main #ghide8 {
+        display: none;
+      }
+      #container #main #ghide0 {
+        display: block;
+      }
+
+      #container #main #bank {
+       color: #88f;
+      }
+
+      #container #main #bank ul {
+        list-style: none;
+        padding: 10px
+      }
+
+      #container #main #bank li {
+        display: inline;
+        text-decoration: none;
+        margin-right: 20px;
+        font-weight: bold;
+      }
+
+      #container #main #bank a {
+        color: #88f;
+        text-decoration: none;
+        padding: 10px;
+        background-color: #44f;
+        border: 2px solid #333;
+        border-radius: 10px;
+      }
+
+      #container #main #inventory {
+       color: gold;
+      }
+
+      #container #main #inventory ul {
+        list-style: none;
+        padding: 10px
+      }
+
+      #container #main #inventory li {
+        display: inline;
+        text-decoration: none;
+        margin-right: 10px;
+        font-weight: bold;
+      }
+
+      #container #main #inventory a {
+        color: #gold;
+        text-decoration: none;
+        padding: 5px;
+        background-color: #44f;
+        border: 2px solid #333;
+        border-radius: 10px;
+      }
+
+      #container #main #AS {
+       color: #faa;
+      }
+
+      #container #main #AS ul {
+        list-style: none;
+        padding: 10px
+      }
+
+      #container #main #AS li {
+        display: inline;
+        text-decoration: none;
+        margin-right: 10px;
+        font-weight: bold;
+      }
+
+      #container #main #AS a {
+        color: #222;
+        text-decoration: none;
+        padding: 5px;
+        background-color: #faa;
+        border: 2px solid #333;
+        border-radius: 10px;
+      }
+
+      #container #main #Map {
+       color: lime;
+       text-decoration: none;
+      }
+
+      #container #main #Map p {
+        text-decoration: none;
+        font-weight: bold;
+        margin-bottom: 50px
+      }
+
+      #container #main #Map a {
+        color: lime;
+        text-decoration: none;
+        padding: 10px;
+        background-color: black;
+        border: 2px solid #333;
+        border-radius: 10px;
+      }
+
+      #container #main #Map img {
+        border: 2px solid #000;
+      }
+
+      #container #main #warehouse ul {
+        list-style: none;
+        padding: 10px
+      }
+
+      #container #main #warehouse li {
+        display: inline;
+        padding: -10px;
+        margin-right: 5px;
+        color: black;
+        font-weight: bolder;
+      }
+
+      #container #main #warehouse a {
+        color: #fff;
+        text-decoration: none;
+        padding: 10px;
+        background-color: #000;
+        border: 2px solid #aaa;
+        border-radius: 10px;
+      }
+
+      #container #main #warehouse h3 {
+        color: #000;
+      }
+
+      #container #main #crafting ul {
+        list-style: none;
+        padding: 10px
+      }
+
+      #container #main #crafting li {
+        display: inline;
+        padding: -10px;
+        margin-right: 5px;
+        color: #f66;
+        font-weight: bolder;
+      }
+
+      #container #main #crafting h3 {
+        color: #f66;
+      }
+
+      #container #main #crafting a {
+        color: brown;
+        text-decoration: none;
+        padding: 10px;
+        background-color: #aaa;
+        border: 2px solid #555;
+        border-radius: 10px;
+      }
+
+      #container #main #mining ul {
+        list-style: none;
+        padding: 10px
+      }
+
+      #container #main #mining h3 {
+        color: #fa5;
+      }
+
+      #container #main #mining li {
+        display: inline;
+        padding: -10px;
+        margin-right: 10px;
+        color: #fa5;
+        font-weight: bolder;
+      }
+
+      #container #main #mining a {
+        color: #fa5;
+        text-decoration: none;
+        padding: 10px;
+        background-color: #777;
+        border: 2px solid #555;
+        border-radius: 10px;
+      }
+
+      #container #main #realestate {
+       color: #afa;
+      }
+
+      #container #main #realestate ul {
+        list-style: none;
+        padding: 10px
+      }
+
+      #container #main #realestate li {
+        display: inline;
+        text-decoration: none;
+        margin-right: 2px;
+        font-weight: bold;
+      }
+
+      #container #main #realestate a {
+        color: #afa;
+        text-decoration: none;
+        padding: 5px;
+        background-color: brown;
+        border: 2px solid #333;
+        border-radius: 10px;
+      }
+
+    </style>
+    <script>
+
+    function store(item){
+      var invent1 = document.getElementById(item+"_ware");
+      //alert("hi");
+      var invent = document.getElementById(item+"_invent");
+      var inventory = document.getElementById('inventory');
+      var inventory1 = document.getElementById('inventory1');
+      var ware = document.getElementById('warehouses');
+
+      if(parseInt(invent.innerHTML) >= 1){
+        if(parseInt(inventory1.innerHTML) <= parseInt(ware.innerHTML)){
+        invent.innerHTML = parseInt(invent.innerHTML) - 1;
+        invent1.innerHTML = parseInt(invent1.innerHTML) + 1;
+        inventory.innerHTML = parseInt(inventory.innerHTML) - 1;
+        inventory1.innerHTML = parseInt(inventory1.innerHTML) + 1;
+        }
+      }
+    }
+
+    function store15(item){
+      var invent1 = document.getElementById(item+"_ware");
+      //alert("hi");
+      var invent = document.getElementById(item+"_invent");
+      var inventory = document.getElementById('inventory');
+      var inventory1 = document.getElementById('inventory1');
+      var ware = document.getElementById('warehouses');
+
+      if(parseInt(invent.innerHTML) >= 15){
+        if((parseInt(inventory1.innerHTML) + 15) <= parseInt(ware.innerHTML)){
+        invent.innerHTML = parseInt(invent.innerHTML) - 15;
+        invent1.innerHTML = parseInt(invent1.innerHTML) + 15;
+        inventory.innerHTML = parseInt(inventory.innerHTML) - 15;
+        inventory1.innerHTML = parseInt(inventory1.innerHTML) + 15;
+        }
+      }
+    }
+
+    function carry15(item){
+      var invent1 = document.getElementById(item+"_ware");
+      //alert("hi");
+      var invent = document.getElementById(item+"_invent");
+      var inventory = document.getElementById('inventory');
+      var inventory1 = document.getElementById('inventory1');
+
+      if(parseInt(invent1.innerHTML) >= 15){
+        if(parseInt(inventory.innerHTML) == 0){
+        invent.innerHTML = parseInt(invent.innerHTML) + 15;
+        invent1.innerHTML = parseInt(invent1.innerHTML) - 15;
+        inventory.innerHTML = parseInt(inventory.innerHTML) + 15;
+        inventory1.innerHTML = parseInt(inventory1.innerHTML) - 15;
+      }
+    }
+  }
+
+    function carry(item){
+      var invent1 = document.getElementById(item+"_ware");
+      //alert("hi");
+      var invent = document.getElementById(item+"_invent");
+      var inventory = document.getElementById('inventory');
+      var inventory1 = document.getElementById('inventory1');
+
+      if(parseInt(invent1.innerHTML) >= 1){
+        if(parseInt(inventory.innerHTML) < 15){
+        invent.innerHTML = parseInt(invent.innerHTML) + 1;
+        invent1.innerHTML = parseInt(invent1.innerHTML) - 1;
+        inventory.innerHTML = parseInt(inventory.innerHTML) + 1;
+        inventory1.innerHTML = parseInt(inventory1.innerHTML) - 1;
+      }
+    }
+  }
+
+  function buy15(item){
+    var gold = document.getElementById('gold');
+    var cost = document.getElementById(item+"_cost").innerHTML;
+    var invent = document.getElementById(item+"_invent");
+    var inventory = document.getElementById('inventory');
+    var goal = document.getElementById('gamewin');
+    var lend = document.getElementById('lend');
+    var sale = document.getElementById('sale');
+
+    if(parseInt(gold.innerHTML) >= parseInt(cost)*15){
+      if(parseInt(inventory.innerHTML) == 0){
+      gold.innerHTML = parseInt(gold.innerHTML) - parseInt(cost)*15;
+      invent.innerHTML = parseInt(invent.innerHTML) + 15;
+      inventory.innerHTML = parseInt(inventory.innerHTML) + 15;
+      sale.innerHTML = parseInt(sale.innerHTML) + parseInt(cost)*15;
+      }
+    }
+  }
+
+
+    function buy(item){
+      var gold = document.getElementById('gold');
+      var cost = document.getElementById(item+"_cost").innerHTML;
+      var invent = document.getElementById(item+"_invent");
+      var inventory = document.getElementById('inventory');
+      var goal = document.getElementById('gamewin');
+      var lend = document.getElementById('lend');
+      var sale = document.getElementById('sale');
+      var ghide1 = document.getElementById('ghide1');
+      var ghide2 = document.getElementById('ghide2');
+      var ghide3 = document.getElementById('ghide3');
+      var ghide4 = document.getElementById('ghide4');
+      var ghide5 = document.getElementById('ghide5');
+      var ghide6 = document.getElementById('ghide6');
+      var ghide7 = document.getElementById('ghide7');
+      var ghide8 = document.getElementById('ghide8');
+      var ghide0 = document.getElementById('ghide0');
+
+      if(parseInt(gold.innerHTML) >= parseInt(cost)){
+        if(parseInt(inventory.innerHTML) < 15){
+        gold.innerHTML = parseInt(gold.innerHTML) - parseInt(cost);
+        invent.innerHTML = parseInt(invent.innerHTML) + 1;
+        inventory.innerHTML = parseInt(inventory.innerHTML) + 1;
+        sale.innerHTML = parseInt(sale.innerHTML) + parseInt(cost);
+        }
+      }
+
+      if(item === "goldstone"){
+        if(parseInt(lend.innerHTML) >= 0){
+        if(parseInt(gold.innerHTML) >= parseInt(cost)){
+        goal.innerHTML = "Congrats, you won the game! Now you get a few new items and locations!";
+        inventory.innerHTML = parseInt(inventory.innerHTML) - 1;
+        ghide1.style.display = 'block';
+        ghide2.style.display = 'block';
+        ghide3.style.display = 'block';
+        ghide4.style.display = 'block';
+        ghide5.style.display = 'block';
+        ghide6.style.display = 'inline';
+        ghide7.style.display = 'inline';
+        ghide8.style.display = 'inline';
+        ghide0.style.display = 'none';
+        sale.innerHTML = parseInt(sale.innerHTML) - parseInt(cost);
+        }
+      }
+       if(parseInt(invent.innerHTML) >= 2){
+         gold.innerHTML = parseInt(gold.innerHTML) + parseInt(cost);
+         invent.innerHTML = parseInt(invent.innerHTML) - 1;
+         inventory.innerHTML = parseInt(inventory.innerHTML) - 1;
+      }
+
+    if(parseInt(lend.innerHTML) > 0){
+      goal.innerHTML = "If you want to buy the goldstone, you need to pay your debts.";
+      gold.innerHTML = parseInt(gold.innerHTML) + parseInt(cost);
+      invent.innerHTML = parseInt(invent.innerHTML) - 1;
+      inventory.innerHTML = parseInt(inventory.innerHTML) - 1;
+    }
+
+      //alert(gold.innerHTML + ", " + cost + ", " + invent);
+    }
+  }
+
+    function sell(item){
+      var gold = document.getElementById('gold');
+      var cost = document.getElementById(item+"_cost").innerHTML;
+      var invent = document.getElementById(item+"_invent");
+      var inventory = document.getElementById('inventory');
+      var earn = document.getElementById('wealth');
+
+        if(invent.innerHTML > 0){
+        gold.innerHTML = parseInt(gold.innerHTML) + parseInt(cost);
+        invent.innerHTML = parseInt(invent.innerHTML) - 1;
+        inventory.innerHTML = parseInt(inventory.innerHTML) - 1;
+        earn.innerHTML = parseInt(earn.innerHTML) + parseInt(cost);
+      }
+
+      //alert(gold.innerHTML + ", " + cost + ", " + invent);
+    }
+
+    function sellall(item){
+      var gold = document.getElementById('gold');
+      var cost = document.getElementById(item+"_cost").innerHTML;
+      var invent = document.getElementById(item+"_invent");
+      var inventory = document.getElementById('inventory');
+      var earn = document.getElementById('wealth');
+
+      if(parseInt(gold.innerHTML) >= parseInt(cost)){
+        if(invent.innerHTML > 0){
+        earn.innerHTML = parseInt(earn.innerHTML) + parseInt(cost)*parseInt(invent.innerHTML);
+        gold.innerHTML = parseInt(gold.innerHTML) + parseInt(cost)*parseInt(invent.innerHTML);
+        inventory.innerHTML = parseInt(inventory.innerHTML) - parseInt(invent.innerHTML);
+        invent.innerHTML = parseInt(invent.innerHTML)*0;
+      }
+      }
+
+      //alert(gold.innerHTML + ", " + cost + ", " + invent);
+    }
+
+    function getRandom(addToBasePrice, basePrice){
+      return Math.floor((Math.random() * addToBasePrice) + basePrice)
+    }
+
+    function changelocation(city){
+
+      var wood = document.getElementById('wood_cost');
+      var stones = document.getElementById('stones_cost');
+      var copper = document.getElementById('copper_cost');
+      var iron = document.getElementById('iron_cost');
+      var crystal = document.getElementById('crystal_cost');
+      var u = document.getElementById('u_cost');
+      var location = document.getElementById('location');
+      var gold = document.getElementById('gold');
+      var day = document.getElementById('daycount');
+      var clock = document.getElementById('hourcount');
+      var ware = document.getElementById('inventory1');
+      var store = document.getElementById('warehouses');
+      var woodware = document.getElementById('wood_ware');
+      var stonesware = document.getElementById('stones_ware');
+      var copperware = document.getElementById('copper_ware');
+      var ironware = document.getElementById('iron_ware');
+      var crystalware = document.getElementById('crystal_ware');
+      var uware = document.getElementById('u_ware');
+      var loggerys = document.getElementById('loggery_product');
+      var quarrys = document.getElementById('quarry_product');
+      var cumines = document.getElementById('cumines_product');
+      var femines = document.getElementById('femines_product');
+      var Cmines = document.getElementById('Cmines_product');
+      var Umines = document.getElementById('Umines_product');
+      var rate = document.getElementById('intrest');
+      var loan = document.getElementById('lend');
+      var product = document.getElementById('product_real');
+      var earn = document.getElementById('wealth');
+      var endvar = document.getElementById('goldstone_invent');
+      var housesNes = document.getElementById('houses_Nesbia');
+      var housesShen = document.getElementById('houses_Shenton');
+      var housesRCB = document.getElementById('houses_RCB');
+      var nusNes = document.getElementById('nu_Nesbia');
+      var nusShen = document.getElementById('nu_Shenton');
+      var nusRCB = document.getElementById('nu_RCB');
+
+      if(parseInt(daycount.innerHTML) >= 1){
+
+      if(city === "stocks"){
+        wood.innerHTML =  getRandom(10, 20);
+        stones.innerHTML =  getRandom(10, 30);
+        copper.innerHTML =  getRandom(20, 80);
+        iron.innerHTML =  getRandom(50, 500);
+        crystal.innerHTML =  getRandom(200, 1000);
+        u.innerHTML =  getRandom(900, 3000);
+        location.innerHTML = "stocks";
+        if(gold.innerHTML >= 100){
+        gold.innerHTML = parseInt(gold.innerHTML) - getRandom(1, 20) + 20;
+      }
+        clock.innerHTML = parseInt(clock.innerHTML) + 1;
+        }
+
+      if(city === "Nesbia"){
+        wood.innerHTML =  10;
+        stones.innerHTML =  20;
+        copper.innerHTML =  50;
+        iron.innerHTML =  100;
+        crystal.innerHTML =  500;
+        u.innerHTML =  1000;
+        location.innerHTML = "Nesbia";
+        if(gold.innerHTML >= 100){
+        gold.innerHTML = parseInt(gold.innerHTML) - getRandom(2, 20) + 20;
+      }
+        clock.innerHTML = parseInt(clock.innerHTML) + 1;
+        }
+
+      if(city === "ironIsland"){
+        wood.innerHTML =  90;
+        stones.innerHTML =  50;
+        copper.innerHTML =  30;
+        iron.innerHTML =  20;
+        crystal.innerHTML =  1000;
+        u.innerHTML =  190;
+        location.innerHTML = "Iron Island";
+        if(gold.innerHTML >= 100){
+        gold.innerHTML = parseInt(gold.innerHTML) - getRandom(100, 20) + 20;
+      }
+        clock.innerHTML = parseInt(clock.innerHTML) + 10;
+        }
+
+      if(city === "shenton"){
+        wood.innerHTML =  1;
+        stones.innerHTML =  15;
+        copper.innerHTML =  55;
+        iron.innerHTML =  250;
+        crystal.innerHTML =  1050;
+        u.innerHTML =  2600;
+        location.innerHTML = "Shenton";
+        if(gold.innerHTML >= 100){
+        gold.innerHTML = parseInt(gold.innerHTML) - getRandom(50, 20) + 20;
+      }
+        clock.innerHTML = parseInt(clock.innerHTML) + 3;
+        }
+
+      if(city === "rockCropBay"){
+        wood.innerHTML =  getRandom(15, 40);
+        stones.innerHTML =  6;
+        copper.innerHTML =  getRandom(40, 90);
+        iron.innerHTML =  getRandom(60, 200);
+        crystal.innerHTML =  getRandom(250, 6000);
+        u.innerHTML =  580;
+        location.innerHTML = "Rockcrop Bay";
+        if(gold.innerHTML >= 100){
+        gold.innerHTML = parseInt(gold.innerHTML) - getRandom(80, 20) + 20;
+      }
+        clock.innerHTML = parseInt(clock.innerHTML) + 5;
+        }
+
+      if(city === "Funkit"){
+        wood.innerHTML =  120;
+        stones.innerHTML =  250;
+        copper.innerHTML =  80;
+        iron.innerHTML =  90;
+        crystal.innerHTML =  50;
+        u.innerHTML =  1020;
+        location.innerHTML = "Funkit Diamond Mine";
+        if(gold.innerHTML >= 100){
+        gold.innerHTML = parseInt(gold.innerHTML) - getRandom(500, 20) + 20;
+      }
+        //alert("hi");
+        clock.innerHTML = parseInt(clock.innerHTML) + 4;
+        //alert("hi");
+        }
+
+        if(city === "Dap"){
+          wood.innerHTML =  540;
+          stones.innerHTML =  250;
+          copper.innerHTML =  180;
+          iron.innerHTML =  290;
+          crystal.innerHTML =  650;
+          u.innerHTML =  2400;
+          location.innerHTML = "Dapton";
+          if(gold.innerHTML >= 100){
+          gold.innerHTML = parseInt(gold.innerHTML) - getRandom(800, 20) + 20;
+        }
+          //alert("hi");
+          clock.innerHTML = parseInt(clock.innerHTML) + 7;
+          //alert("hi");
+          }
+
+        //alert("hi");
+
+      if(parseInt(clock.innerHTML) >= 24){
+        day.innerHTML = parseInt(day.innerHTML) + 1;
+        gold.innerHTML = parseInt(gold.innerHTML) + parseInt(product.innerHTML);
+        earn.innerHTML = parseInt(earn.innerHTML) + parseInt(product.innerHTML);
+        //alert("hi");
+        clock.innerHTML = parseInt(clock.innerHTML) - 24;
+        loan.innerHTML = Math.floor(parseInt(loan.innerHTML)*parseFloat(rate.innerHTML) + parseInt(loan.innerHTML));
+
+        if(parseInt(ware.innerHTML) <= (parseInt(store.innerHTML) - parseInt(loggerys.innerHTML))){
+        woodware.innerHTML = parseInt(woodware.innerHTML) + parseInt(loggerys.innerHTML);
+        ware.innerHTML = parseInt(ware.innerHTML) + parseInt(loggerys.innerHTML);
+      }
+       if(parseInt(ware.innerHTML) <= (parseInt(store.innerHTML) - parseInt(quarrys.innerHTML))){
+       stonesware.innerHTML = parseInt(stonesware.innerHTML) + parseInt(quarrys.innerHTML);
+       ware.innerHTML = parseInt(ware.innerHTML) + parseInt(quarrys.innerHTML);
+      }
+       if(parseInt(ware.innerHTML) <= (parseInt(store.innerHTML) - parseInt(cumines.innerHTML))){
+       copperware.innerHTML = parseInt(copperware.innerHTML) + parseInt(cumines.innerHTML);
+       ware.innerHTML = parseInt(ware.innerHTML) + parseInt(cumines.innerHTML);
+      }
+       if(parseInt(ware.innerHTML) <= (parseInt(store.innerHTML) - parseInt(femines.innerHTML))){
+       ironware.innerHTML = parseInt(ironware.innerHTML) + parseInt(femines.innerHTML);
+       ware.innerHTML = parseInt(ware.innerHTML) + parseInt(femines.innerHTML);
+      }
+       if(parseInt(ware.innerHTML) <= (parseInt(store.innerHTML) - parseInt(Cmines.innerHTML))){
+       crystalware.innerHTML = parseInt(crystalware.innerHTML) + parseInt(Cmines.innerHTML);
+       ware.innerHTML = parseInt(ware.innerHTML) + parseInt(Cmines.innerHTML);
+      }
+      if(parseInt(ware.innerHTML) <= (parseInt(store.innerHTML) - parseInt(Umines.innerHTML))){
+      uware.innerHTML = parseInt(uware.innerHTML) + parseInt(Umines.innerHTML);
+      ware.innerHTML = parseInt(ware.innerHTML) + parseInt(Umines.innerHTML);
+     }
+
+     var value = getRandom(100,1);
+     console.log(value);
+
+        if(value <= 6){
+          alert("You've been robbed");
+         if(value == 1){
+           alert("you have lost " + parseInt(loggerys.innerHTML) + " wood");
+           woodware.innerHTML = parseInt(woodware.innerHTML) - parseInt(loggerys.innerHTML);
+         }
+         if(value == 2){
+           alert("you have lost " + parseInt(quarrys.innerHTML) + " stone");
+           stonesware.innerHTML = parseInt(stonesware.innerHTML) - parseInt(quarrys.innerHTML);
+         }
+         if(value == 3){
+           alert("you have lost " + parseInt(femines.innerHTML) + " iron");
+           ironware.innerHTML = parseInt(ironware.innerHTML) - parseInt(femines.innerHTML);
+         }
+         if(value == 4){
+           alert("you have lost " + parseInt(cumines.innerHTML) + " copper");
+           copperware.innerHTML = parseInt(copperware.innerHTML) - parseInt(cumines.innerHTML);
+         }
+         if(value == 5){
+           alert("you have lost " + parseInt(Cmines.innerHTML) + " crystal");
+           crystalware.innerHTML = parseInt(crystalware.innerHTML) - parseInt(Cmines.innerHTML);
+         }
+         if(value == 6){
+           if(parseInt(endvar.innerHTML) >= 1){
+           alert("you have lost " + parseInt(Umines.innerHTML) + " uranium");
+           uware.innerHTML = parseInt(uware.innerHTML) - parseInt(Umines.innerHTML);
+         } else {
+           alert("you have sucsesfully avoided the robbery");
+         }
+       }
+        }
+
+        if(value >= 95){
+          alert("You've stumbled upon a treasure");
+         if(value == 100){
+           if(parseInt(ware.innerHTML) <= parseInt(store.innerHTML)+ parseInt(loggerys.innerHTML))
+           alert("you have gained " + parseInt(loggerys.innerHTML) + " wood");
+           woodware.innerHTML = parseInt(woodware.innerHTML) + parseInt(loggerys.innerHTML);
+         }
+         if(value == 96){
+           alert("you have gained " + parseInt(quarrys.innerHTML) + " stone");
+           stonesware.innerHTML = parseInt(stonesware.innerHTML) + parseInt(quarrys.innerHTML);
+         }
+         if(value == 97){
+           alert("you have gained " + parseInt(femines.innerHTML) + " iron");
+           ironware.innerHTML = parseInt(ironware.innerHTML) + parseInt(femines.innerHTML);
+         }
+         if(value == 98){
+           alert("you have gained " + parseInt(cumines.innerHTML) + " copper");
+           copperware.innerHTML = parseInt(copperware.innerHTML) + parseInt(cumines.innerHTML);
+         }
+         if(value == 99){
+           alert("you have gained " + parseInt(Cmines.innerHTML) + " crystal");
+           crystalware.innerHTML = parseInt(crystalware.innerHTML) + parseInt(Cmines.innerHTML);
+         }
+         if(value == 95){
+           if(parseInt(endvar.innerHTML) >= 1){
+           alert("you have gained " + parseInt(Umines.innerHTML) + " uranium");
+           uware.innerHTML = parseInt(uware.innerHTML) + parseInt(Umines.innerHTML);
+         } else {
+           alert("you found out there was nothing useful in it");
+         }
+         }
+        }
+        if(value >= 49){
+          if(value <= 54){
+          alert("a merchant has arrived");
+        if(value == 50){
+          alert("he is selling wood at half price");
+          wood.innerHTML = Math.floor(parseInt(wood.innerHTML)/2);
+        }
+        if(value == 51){
+          alert("he is selling stone at half price");
+          stones.innerHTML = Math.floor(parseInt(stones.innerHTML)/2);
+        }
+        if(value == 52){
+          alert("he is selling iron at half price");
+          iron.innerHTML = Math.floor(parseInt(iron.innerHTML)/2);
+        }
+        if(value == 53){
+          alert("he is selling copper at half price");
+          copper.innerHTML = Math.floor(parseInt(copper.innerHTML)/2);
+        }
+        if(value == 54){
+          alert("he is selling crystal at half price");
+          crystal.innerHTML = Math.floor(parseInt(crystal.innerHTML)/2);
+        }
+        if(value == 49){
+          if(parseInt(endvar.innerHTML) >= 1){
+          alert("he is selling crystal at half price");
+          u.innerHTML = Math.floor(parseInt(u.innerHTML)/2);
+        } else {
+          alert("He wasn't selling anyting useful");
+        }
+      }
+      }
+        }
+        if(value >= 56){
+          if(value <= 61){
+          alert("a trade route was sabotaged");
+        if(value == 56){
+          alert("the price of wood has doubled");
+          wood.innerHTML = Math.floor(parseInt(wood.innerHTML)*2);
+        }
+        if(value == 57){
+          alert("the price of stones has doubled");
+          stones.innerHTML = Math.floor(parseInt(stones.innerHTML)*2);
+        }
+        if(value == 58){
+          alert("the price of iron has doubled");
+          iron.innerHTML = Math.floor(parseInt(iron.innerHTML)*2);
+        }
+        if(value == 59){
+          alert("the price of copper has doubled");
+          copper.innerHTML = Math.floor(parseInt(copper.innerHTML)*2);
+        }
+        if(value == 60){
+          alert("the price of crystal has doubled");
+          crystal.innerHTML = Math.floor(parseInt(crystal.innerHTML)*2);
+        }
+        if(value == 61){
+          if(parseInt(endvar.innerHTML) >= 1){
+          alert("he is selling uranium at half price");
+          u.innerHTML = Math.floor(parseInt(u.innerHTML)*2);
+        } else {
+          alert("The tradesmen arrived anyway");
+        }
+        }
+      }
+        }
+        if(value >= 70){
+          if(value <= 71){
+          alert("a bank error occored");
+        if(value == 70){
+          alert("you have lost all your debts");
+          loan.innerHTML = parseInt(loan.innerHTML)*0;
+        }
+        if(value == 71){
+          alert("You debt has doubled");
+          loan.innerHTML = parseInt(loan.innerHTML)*2;
+        }
+      }
+        }
+        if(value >= 72){
+          if(value <= 73){
+          alert("You've gone to court");
+        if(value == 72){
+          alert("you have got a speeding fine of 25% of your wealth");
+          gold.innerHTML = Math.floor(parseInt(gold.innerHTML)/1.25);
+        }
+        if(value == 73){
+          alert("you won a lawsutit and have gained 25% of your wealth");
+          gold.innerHTML = Math.floor(parseInt(gold.innerHTML)*1.25);
+        }
+      }
+        }
+        if(value >= 40){
+          if(value <= 41){
+          alert("you have lost some property");
+        if(value == 40){
+          alert("A market crash caused you to turn all of your daily realestate profits into "+parseInt(product.innerHTML)+" gold debt");
+          loan.innerHTML = parseInt(loan.innerHTML) + parseInt(product.innerHTML);
+        }
+        if(value == 41){
+          if(parseInt(endvar.innerHTML) >= 1){
+          alert("A surge in energy prices made you loose "+parseInt(product.innerHTML)+" gold");
+          gold.innerHTML = parseInt(gold.innerHTML) - parseInt(product.innerHTML);
+        } else {
+          alert("you have sucsesfully avoided the loss");
+        }
+        }
+      }
+        }
+        if(value >= 25){
+          if(value <= 27){
+          alert("A large wildfire caused you to loose some property");
+        if(value == 25){
+          alert("You lost "+parseInt(housesNes.innerHTML)+" houses in Nesbia");
+          housesNes.innerHTML = parseInt(housesNes.innerHTML)*0;
+          product.innerHTML = parseInt(product.innerHTML) - 2*parseInt(housesNes.innerHTML);
+        }
+        if(value == 26){
+          alert("You lost "+parseInt(housesShen.innerHTML)+" houses in Shenton");
+          housesShen.innerHTML = parseInt(housesShen.innerHTML)*0;
+          product.innerHTML = parseInt(product.innerHTML) - 1*parseInt(housesShen.innerHTML);
+        }
+        if(value == 27){
+          alert("You lost "+parseInt(housesRCB.innerHTML)+" houses in Rockcrop Bay");
+          housesRCB.innerHTML = parseInt(housesRCB.innerHTML)*0;
+          product.innerHTML = parseInt(product.innerHTML) - 5*parseInt(housesRCB.innerHTML);
+        }
+        }
+        if(value >= 28){
+          if(value <= 30){
+            if(parseInt(endvar.innerHTML) >= 1){
+          alert("A nuculear meltdown caused you to loose some reactors");
+        if(value == 29){
+          alert("You lost "+parseInt(nusNes.innerHTML)+" reactors in Nesbia");
+          nusNes.innerHTML = parseInt(nusNes.innerHTML)*0;
+          product.innerHTML = parseInt(product.innerHTML) - 5*parseInt(nusNes.innerHTML);
+        }
+        if(value == 30){
+          alert("You lost "+parseInt(nusShen.innerHTML)+" reactors in Shenton");
+          nusShen.innerHTML = parseInt(nusShen.innerHTML)*0;
+          product.innerHTML = parseInt(product.innerHTML) - 3*parseInt(nusShen.innerHTML);
+        }
+        if(value == 28){
+          alert("You lost "+parseInt(nusRCB.innerHTML)+" reactors in Rockcrop Bay");
+          nusRCB.innerHTML = parseInt(nusRCB.innerHTML)*0;
+          product.innerHTML = parseInt(product.innerHTML) - 8*parseInt(nusRCB.innerHTML);
+        }
+        }
+        }
+      }
+        }
+      }
+    }
+  }
+
+    function forge(alloy){
+      var item = document.getElementById(alloy+"_invent");
+      var wood = document.getElementById('wood_ware');
+      var stones = document.getElementById('stones_ware');
+      var copper = document.getElementById('copper_ware');
+      var iron = document.getElementById('iron_ware');
+      var crystal = document.getElementById('crystal_ware');
+      var u = document.getElementById('u_ware');
+      var invent = document.getElementById('inventory');
+      var invent1 = document.getElementById('inventory1');
+
+      if(alloy === "steel"){
+        if(parseInt(copper.innerHTML) >= 1){
+          if(parseInt(iron.innerHTML) >= 4){
+            if(parseInt(crystal.innerHTML) >= 3){
+              item.innerHTML = parseInt(item.innerHTML) + 1;
+              //alert("hi");
+              copper.innerHTML = parseInt(copper.innerHTML) - 1;
+              iron.innerHTML = parseInt(iron.innerHTML) - 4;
+              crystal.innerHTML = parseInt(crystal.innerHTML) - 3;
+              //alert("hi");
+              invent.innerHTML = parseInt(invent.innerHTML) + 1;
+              invent1.innerHTML = parseInt(invent1.innerHTML) - 8;
+            }
+
+          }
+        }
+      }
+
+      if(alloy === "bronze"){
+        if(parseInt(copper.innerHTML) >= 4){
+          if(parseInt(iron.innerHTML) >= 3){
+            if(parseInt(crystal.innerHTML) >= 1){
+              item.innerHTML = parseInt(item.innerHTML) + 1;
+              //alert("hi");
+              copper.innerHTML = parseInt(copper.innerHTML) - 4;
+              iron.innerHTML = parseInt(iron.innerHTML) - 3;
+              crystal.innerHTML = parseInt(crystal.innerHTML) - 1;
+              //alert("hi");
+              invent.innerHTML = parseInt(invent.innerHTML) + 1;
+              invent1.innerHTML = parseInt(invent1.innerHTML) - 8;
+            }
+
+          }
+        }
+      }
+
+      if(alloy === "tool"){
+        if(parseInt(wood.innerHTML) >= 5){
+          if(parseInt(stones.innerHTML) >= 3){
+            if(parseInt(copper.innerHTML) >= 2){
+              item.innerHTML = parseInt(item.innerHTML) + 1;
+              //alert("hi");
+              wood.innerHTML = parseInt(wood.innerHTML) - 5;
+              stones.innerHTML = parseInt(stones.innerHTML) - 3;
+              copper.innerHTML = parseInt(copper.innerHTML) - 2;
+              invent.innerHTML = parseInt(invent.innerHTML) + 1;
+              invent1.innerHTML = parseInt(invent1.innerHTML) - 10;
+            }
+
+          }
+        }
+      }
+
+      if(alloy === "furn"){
+        if(parseInt(wood.innerHTML) >= 6){
+          if(parseInt(stones.innerHTML) >= 4){
+            if(parseInt(iron.innerHTML) >= 1){
+              item.innerHTML = parseInt(item.innerHTML) + 1;
+              //alert("hi");
+              wood.innerHTML = parseInt(wood.innerHTML) - 6;
+              stones.innerHTML = parseInt(stones.innerHTML) - 4;
+              iron.innerHTML = parseInt(iron.innerHTML) - 1;
+              invent.innerHTML = parseInt(invent.innerHTML) + 1;
+              invent1.innerHTML = parseInt(invent1.innerHTML) - 11;
+            }
+
+          }
+        }
+      }
+
+      if(alloy === "house"){
+        if(parseInt(wood.innerHTML) >= 20){
+          if(parseInt(stones.innerHTML) >= 20){
+            if(parseInt(iron.innerHTML) >= 10){
+              item.innerHTML = parseInt(item.innerHTML) + 1;
+              //alert("hi");
+              wood.innerHTML = parseInt(wood.innerHTML) - 20;
+              stones.innerHTML = parseInt(stones.innerHTML) - 20;
+              iron.innerHTML = parseInt(iron.innerHTML) - 10;
+              invent.innerHTML = parseInt(invent.innerHTML) + 1;
+              invent1.innerHTML = parseInt(invent1.innerHTML) - 50;
+            }
+
+          }
+        }
+      }
+      if(alloy === "nu"){
+        if(parseInt(iron.innerHTML) >= 27){
+          if(parseInt(u.innerHTML) >= 5){
+            if(parseInt(crystal.innerHTML) >= 6){
+              item.innerHTML = parseInt(item.innerHTML) + 1;
+              //alert("hi");
+              u.innerHTML = parseInt(u.innerHTML) - 5;
+              crystal.innerHTML = parseInt(crystal.innerHTML) - 6;
+              iron.innerHTML = parseInt(iron.innerHTML) - 27;
+              invent.innerHTML = parseInt(invent.innerHTML) + 1;
+              invent1.innerHTML = parseInt(invent1.innerHTML) - 38;
+            }
+
+          }
+        }
+      }
+
+    }
+
+    function expand(expanse){
+      var warehouse = document.getElementById('warehouses');
+      var cost = document.getElementById('WC');
+      var gold = document.getElementById('gold');
+
+      if(expanse === "warehouse"){
+        if(parseInt(warehouse.innerHTML) >= 25){
+        if(parseInt(gold.innerHTML) >= parseInt(cost.innerHTML)){
+        warehouse.innerHTML = parseInt(warehouse.innerHTML) + 25;
+        cost.innerHTML = parseInt(cost.innerHTML) + (20*parseInt(warehouse.innerHTML)/25);
+        gold.innerHTML = parseInt(gold.innerHTML) - parseInt(cost.innerHTML) + (20*parseInt(warehouse.innerHTML)/25);
+      }
+     }
+   }
+   if(expanse === "warehouse"){
+     if(parseInt(warehouse.innerHTML) < 25){
+       if(parseInt(gold.innerHTML) >= parseInt(cost.innerHTML)){
+         warehouse.innerHTML = parseInt(warehouse.innerHTML) + 25;
+         gold.innerHTML = parseInt(gold.innerHTML) - 25;
+         cost.innerHTML = parseInt(cost.innerHTML) + 75;
+       }
+     }
+   }
+    }
+
+    function build(mine){
+      var amount = document.getElementById(mine+"_amount");
+      var product = document.getElementById(mine+"_product");
+      var steel = document.getElementById('steel_ware');
+      var bronze = document.getElementById('bronze_ware');
+      var tool = document.getElementById('tool_ware');
+      var invent = document.getElementById('inventory1');
+
+      if(mine === "loggery"){
+        if(bronze.innerHTML >= 1){
+          if(tool.innerHTML >= 1){
+            amount.innerHTML = parseInt(amount.innerHTML) + 1;
+            product.innerHTML = parseInt(product.innerHTML) + 5;
+            bronze.innerHTML = parseInt(bronze.innerHTML) - 1;
+            tool.innerHTML = parseInt(tool.innerHTML) - 1;
+            invent.innerHTML = parseInt(invent.innerHTML) - 2;
+          }
+        }
+      }
+
+      if(mine === "quarry"){
+        if(steel.innerHTML >= 1){
+          if(tool.innerHTML >= 1){
+            amount.innerHTML = parseInt(amount.innerHTML) + 1;
+            product.innerHTML = parseInt(product.innerHTML) + 3;
+            steel.innerHTML = parseInt(steel.innerHTML) - 1;
+            tool.innerHTML = parseInt(tool.innerHTML) - 1;
+            invent.innerHTML = parseInt(invent.innerHTML) - 2;
+          }
+        }
+      }
+
+      if(mine === "cumines"){
+        if(steel.innerHTML >= 2){
+          if(tool.innerHTML >= 3){
+            amount.innerHTML = parseInt(amount.innerHTML) + 1;
+            product.innerHTML = parseInt(product.innerHTML) + 2;
+            steel.innerHTML = parseInt(steel.innerHTML) - 2;
+            tool.innerHTML = parseInt(tool.innerHTML) - 3;
+            invent.innerHTML = parseInt(invent.innerHTML) - 5;
+          }
+        }
+      }
+
+      if(mine === "femines"){
+        if(steel.innerHTML >= 5){
+          if(tool.innerHTML >= 3){
+            amount.innerHTML = parseInt(amount.innerHTML) + 1;
+            product.innerHTML = parseInt(product.innerHTML) + 2;
+            steel.innerHTML = parseInt(steel.innerHTML) - 5;
+            tool.innerHTML = parseInt(tool.innerHTML) - 3;
+            invent.innerHTML = parseInt(invent.innerHTML) - 8;
+          }
+        }
+      }
+
+      if(mine === "Cmines"){
+        if(steel.innerHTML >= 7){
+          if(tool.innerHTML >= 4){
+            if(bronze.innerHTML >= 3){
+            amount.innerHTML = parseInt(amount.innerHTML) + 1;
+            product.innerHTML = parseInt(product.innerHTML) + 2;
+            steel.innerHTML = parseInt(steel.innerHTML) - 7;
+            tool.innerHTML = parseInt(tool.innerHTML) - 4;
+            bronze.innerHTML = parseInt(bronze.innerHTML) - 3;
+            invent.innerHTML = parseInt(invent.innerHTML) - 14;
+          }
+        }
+        }
+      }
+      if(mine === "Umines"){
+        if(steel.innerHTML >= 10){
+          if(tool.innerHTML >= 5){
+            if(bronze.innerHTML >= 6){
+            amount.innerHTML = parseInt(amount.innerHTML) + 1;
+            product.innerHTML = parseInt(product.innerHTML) + 1;
+            steel.innerHTML = parseInt(steel.innerHTML) - 10;
+            tool.innerHTML = parseInt(tool.innerHTML) - 5;
+            bronze.innerHTML = parseInt(bronze.innerHTML) - 6;
+            invent.innerHTML = parseInt(invent.innerHTML) - 21;
+          }
+        }
+        }
+      }
+    }
+
+    function start(difficulty){
+      var beggining = document.getElementById('gameselect');
+      var status = document.getElementById('gamewin');
+      var gold = document.getElementById('gold');
+      var day = document.getElementById('daycount');
+      var rate = document.getElementById('intrest');
+      var loan = document.getElementById('lend');
+      var wood = document.getElementById('wood_ware');
+      var stones = document.getElementById('stones_ware');
+      var copper = document.getElementById('copper_ware');
+      var iron = document.getElementById('iron_ware');
+      var crystal = document.getElementById('crystal_ware');
+      var steel = document.getElementById('steel_ware');
+      var bronze = document.getElementById('bronze_ware');
+      var tools = document.getElementById('tool_ware');
+      var furn = document.getElementById('furn_invent');
+      var houses = document.getElementById('house_invent');
+      var wares = document.getElementById('warehouses');
+      var WaC = document.getElementById('inventory1');
+      var invent = document.getElementById('inventory');
+
+      if(difficulty == 'insta'){
+        beggining.innerHTML = null;
+        gold.innerHTML = 1000000000000;
+        day.innerHTML = 1;
+        status.innerHTML = "Buy the goldstone to win";
+        rate.innerHTML = parseInt(rate.innerHTML) + 1;
+        lend.innerHTML = 0;
+        invent.innerHTML = parseInt(invent.innerHTML) + 10;
+        wood.innerHTML = parseInt(wood.innerHTML) + 50;
+        stones.innerHTML = parseInt(stones.innerHTML) + 50;
+        iron.innerHTML = parseInt(iron.innerHTML) + 50;
+        copper.innerHTML = parseInt(copper.innerHTML) + 50;
+        crystal.innerHTML = parseInt(crystal.innerHTML) + 50;
+        steel.innerHTML = parseInt(steel.innerHTML) + 50;
+        bronze.innerHTML = parseInt(bronze.innerHTML) + 50;
+        tools.innerHTML = parseInt(tools.innerHTML) + 50;
+        furn.innerHTML = parseInt(furn.innerHTML) + 5;
+        houses.innerHTML = parseInt(houses.innerHTML) + 5;
+        wares.innerHTML = parseInt(wares.innerHTML) + 500;
+        WaC.innerHTML = parseInt(WaC.innerHTML) + 400;
+      }
+
+      if(difficulty == 'begginer'){
+        beggining.innerHTML = null;
+        gold.innerHTML = 1000000;
+        day.innerHTML = 1;
+        status.innerHTML = "Buy the goldstone to win";
+        rate.innerHTML = parseInt(rate.innerHTML) + 0.01;
+        lend.innerHTML = 0;
+      }
+
+      if(difficulty == 'easy'){
+        beggining.innerHTML = null;
+        gold.innerHTML = 100000;
+        day.innerHTML = 1;
+        status.innerHTML = "Buy the goldstone to win";
+        rate.innerHTML = parseInt(rate.innerHTML) + 0.05;
+        lend.innerHTML = 0;
+      }
+
+      if(difficulty == 'medium'){
+        beggining.innerHTML = null;
+        gold.innerHTML = 10000;
+        day.innerHTML = 1;
+        status.innerHTML = "Buy the goldstone to win";
+        rate.innerHTML = parseInt(rate.innerHTML) + 0.025;
+        lend.innerHTML = 0;
+      }
+
+      if(difficulty == 'hard'){
+        beggining.innerHTML = null;
+        gold.innerHTML = 1000;
+        day.innerHTML = 1;
+        status.innerHTML = "Buy the goldstone to win";
+        rate.innerHTML = parseInt(rate.innerHTML) + 0.05;
+        lend.innerHTML = 0;
+      }
+
+      if(difficulty == 'impossible'){
+        beggining.innerHTML = null;
+        gold.innerHTML = 100;
+        day.innerHTML = 1;
+        status.innerHTML = "Buy the goldstone to win";
+        rate.innerHTML = parseInt(rate.innerHTML) + 0.075;
+        lend.innerHTML = 0;
+      }
+
+      if(difficulty == 'squareone'){
+        beggining.innerHTML = null;
+        gold.innerHTML = 10;
+        day.innerHTML = 1;
+        status.innerHTML = "Buy the goldstone to win";
+        rate.innerHTML = parseInt(rate.innerHTML) + 0.15;
+        lend.innerHTML = 0;
+      }
+
+      if(difficulty == 'dirt'){
+        beggining.innerHTML = null;
+        gold.innerHTML = 1;
+        day.innerHTML = 1;
+        status.innerHTML = "Buy the goldstone to win";
+        rate.innerHTML = parseInt(rate.innerHTML) + 0.5;
+        lend.innerHTML = 0;
+      }
+    }
+
+    function Changedes(description){
+      var status = document.getElementById('gamewin');
+
+      if(description == 'insta'){
+        status.innerHTML = "To test the game for bugs. (1 Trillion gold and other materials)";
+      }
+
+      if(description == 'begginer'){
+        status.innerHTML = "An easy way of completing the game, made for people to explore the game. (1 million gold)";
+      }
+      if(description == 'easy'){
+        status.innerHTML = "A fun way of playing the game for new players. (100000 gold)";
+      }
+      if(description == 'medium'){
+        status.innerHTML = "For the player who wants to have a good crack at the game. (10000 gold)";
+      }
+      if(description == 'hard'){
+        status.innerHTML = "For a more experienced person who wants a challenge (and wants to waste a lot of time). (1000 gold)";
+      }
+      if(description == 'impossible'){
+        status.innerHTML = "This is the option for hardcore players. This is the most realistic mode. (100 gold)";
+      }
+      if(description == 'squareone'){
+        status.innerHTML = "A very hard mode where you literally start at square one. (10 gold)";
+      }
+      if(description == 'dirt'){
+        status.innerHTML = "Why do you do this to yourself? (1 gold)";
+      }
+      if(description == 'leave'){
+        status.innerHTML = "To start the game, choose a difficulty";
+      }
+    }
+
+    function loan(amount){
+      var gold = document.getElementById('gold');
+      var lend = document.getElementById('lend');
+
+      if (amount == 100){
+        gold.innerHTML = parseInt(gold.innerHTML) + 100;
+        lend.innerHTML = parseInt(lend.innerHTML) + 100;
+      }
+
+      if (amount == 1000){
+        gold.innerHTML = parseInt(gold.innerHTML) + 1000;
+        lend.innerHTML = parseInt(lend.innerHTML) + 1000;
+      }
+
+      if (amount == 10000){
+        gold.innerHTML = parseInt(gold.innerHTML) + 10000;
+        lend.innerHTML = parseInt(lend.innerHTML) + 10000;
+      }
+    }
+
+    function pay(sum){
+      var gold = document.getElementById('gold');
+      var lend = document.getElementById('lend');
+      var money = document.getElementById(sum);
+      var pay = document.getElementById('pay');
+
+      if(parseInt(lend.innerHTML) >= 1){
+
+      if (sum == 1){
+        gold.innerHTML = parseInt(gold.innerHTML) - 1;
+        lend.innerHTML = parseInt(lend.innerHTML) - 1;
+        pay.innerHTML = parseInt(pay.innerHTML) + 1;
+      }
+    }
+
+    if(parseInt(lend.innerHTML) >= 10){
+
+      if (sum == 10){
+        gold.innerHTML = parseInt(gold.innerHTML) - 10;
+        lend.innerHTML = parseInt(lend.innerHTML) - 10;
+        pay.innerHTML = parseInt(pay.innerHTML) + 10;
+      }
+    }
+
+    if(parseInt(lend.innerHTML) >= 100){
+
+      if (sum == 100){
+        gold.innerHTML = parseInt(gold.innerHTML) - 100;
+        lend.innerHTML = parseInt(lend.innerHTML) - 100;
+        pay.innerHTML = parseInt(pay.innerHTML) + 100;
+      }
+    }
+
+      if(parseInt(lend.innerHTML) >= 1000){
+
+      if (sum == 1000){
+        gold.innerHTML = parseInt(gold.innerHTML) - 1000;
+        lend.innerHTML = parseInt(lend.innerHTML) - 1000;
+        pay.innerHTML = parseInt(pay.innerHTML) + 1000;
+      }
+    }
+
+    if(parseInt(lend.innerHTML) >= 10000){
+
+    if (sum == 10000){
+      gold.innerHTML = parseInt(gold.innerHTML) - 10000;
+      lend.innerHTML = parseInt(lend.innerHTML) - 10000;
+      pay.innerHTML = parseInt(pay.innerHTML) + 10000;
+    }
+  }
+  }
+
+  function changePage(page){
+   var pages = document.getElementById(page);
+   var stat = document.getElementById(page+"_stat");
+
+   if (pages.style.display === 'none') {
+       pages.style.display = 'block';
+       stat.innerHTML = "shown";
+   } else {
+       pages.style.display = 'none';
+       stat.innerHTML = "hidden";
+   }
+}
+
+function changePageDes(description){
+  var status = document.getElementById('hover');
+
+  if(description == 'items'){
+    status.innerHTML = "This is where you buy and sell the raw materials";
+  }
+  if(description == 'Inventory'){
+    status.innerHTML = "This keeps track of your general info. i.e. days, gold and the goal of the game. This is where you also begin the game.";
+  }
+  if(description == 'Map'){
+    status.innerHTML = "This is where you change your location and travel through this world.";
+  }
+  if(description == 'bank'){
+    status.innerHTML = "This where you get loans.";
+  }
+  if(description == 'crafting'){
+    status.innerHTML = "This is where you craft more useful items out of others. All items crafted go into your general inventory.";
+  }
+  if(description == 'warehouse'){
+    status.innerHTML = "This is where you store your items for crafting and to stop inventory overflow";
+  }
+  if(description == 'mining'){
+    status.innerHTML = "This is where you make Mines and quarrys to collect rescources automatically";
+  }
+  if(description == 'realestate'){
+    status.innerHTML = "This is where you build houses to earn gold automatically.";
+  }
+  if(description == 'AS'){
+    status.innerHTML = "This is where you win acheivements by reaching certain objectives.";
+  }
+  if(description == 'leave'){
+    status.innerHTML = "Hover over the yellow buttons to get a description of each element";
+  }
+}
+
+function plot(city){
+  var plot = document.getElementById("plots_"+city);
+  var house = document.getElementById("houses_"+city);
+  var gold = document.getElementById('gold');
+  var cost = document.getElementById("cost_"+city);
+  var sale = document.getElementById('sale');
+  var earn = document.getElementById('wealth');
+  //alert("hi");
+
+if(parseInt(plot.innerHTML) < 50){
+  if(parseInt(gold.innerHTML) >= parseInt(cost.innerHTML)){
+    //alert("hi");
+    plot.innerHTML = parseInt(plot.innerHTML) + 1;
+    gold.innerHTML = parseInt(gold.innerHTML) - parseInt(cost.innerHTML);
+    cost.innerHTML = Math.floor((parseInt(cost.innerHTML)*1.2) + 1);
+  }
+}
+}
+
+function plotX(city){
+  var plot = document.getElementById("plots_"+city);
+  var gold = document.getElementById('gold');
+  var cost = document.getElementById("cost_"+city);
+  var houses = document.getElementById("houses_"+city);
+  var nus = document.getElementById("nu_"+city);
+  var product = document.getElementById('product_real');
+  var house = document.getElementById('house_invent');
+  var nu = document.getElementById('nu_invent');
+  var earn = document.getElementById('wealth');
+  var tot = document.getElementById("tot_"+city);
+  console.log(plot);
+  //alert("lol");
+
+  if(parseInt(plot.innerHTML) >= 1){
+    //alert("lol");
+    cost.innerHTML = Math.ceil((parseInt(cost.innerHTML)/1.2) - 1);
+    plot.innerHTML = parseInt(plot.innerHTML) - 1;
+    //alert("plot");
+    if(parseInt(tot.innerHTML) >= parseInt(plot.innerHTML)){
+
+      if(parseInt(houses.innerHTML) == 0){
+        if(parseInt(nus.innerHTML) >= 1){
+        nus.innerHTML = parseInt(nus.innerHTML) - 1;
+        gold.innerHTML = parseInt(gold.innerHTML) + 12500;
+        earn.innerHTML = parseInt(earn.innerHTML) + 12500;
+        tot.innerHTML = parseInt(tot.innerHTML) - 1;
+
+
+        if(city === "Nesbia"){
+        product.innerHTML = parseInt(product.innerHTML) - 5;
+      }
+
+        if(city === "Shenton"){
+        product.innerHTML = parseInt(product.innerHTML) - 3;
+      }
+
+        if(city === "RCB"){
+        product.innerHTML = parseInt(product.innerHTML) - 8;
+       }
+      }
+    }
+      if(parseInt(nus.innerHTML) <= 0){
+        if(parseInt(houses.innerHTML) >= 1){
+        houses.innerHTML = parseInt(houses.innerHTML) - 1;
+        gold.innerHTML = parseInt(gold.innerHTML) + 1700;
+        earn.innerHTML = parseInt(earn.innerHTML) + 1700;
+        tot.innerHTML = parseInt(tot.innerHTML) - 1;
+
+        if(city === "Nesbia"){
+        product.innerHTML = parseInt(product.innerHTML) - 2;
+      }
+
+        if(city === "Shenton"){
+        product.innerHTML = parseInt(product.innerHTML) - 1;
+      }
+
+        if(city === "RCB"){
+        product.innerHTML = parseInt(product.innerHTML) - 5;
+       }
+      }
+    }
+      if(parseInt(nus.innerHTML) >= 1){
+        if(parseInt(houses.innerHTML) >= 1){
+          houses.innerHTML = parseInt(houses.innerHTML) - 1;
+          gold.innerHTML = parseInt(gold.innerHTML) + 1700;
+          earn.innerHTML = parseInt(earn.innerHTML) + 1700;
+          tot.innerHTML = parseInt(tot.innerHTML) - 1;
+
+          if(city === "Nesbia"){
+          product.innerHTML = parseInt(product.innerHTML) - 2;
+        }
+
+          if(city === "Shenton"){
+          product.innerHTML = parseInt(product.innerHTML) - 1;
+        }
+
+          if(city === "RCB"){
+          product.innerHTML = parseInt(product.innerHTML) - 5;
+         }
+        }
+      }
+
+}
+}
+}
+
+function construct(city){
+  var plot = document.getElementById("plots_"+city);
+  var gold = document.getElementById('gold');
+  var cost = document.getElementById("cost_"+city);
+  var houses = document.getElementById("houses_"+city);
+  var product = document.getElementById('product_real');
+  var house = document.getElementById('house_invent');
+  var invent = document.getElementById('inventory');
+  var nus = document.getElementById("nu_"+city);
+  var tot = document.getElementById("tot_"+city);
+
+  if(parseInt(plot.innerHTML) > parseInt(tot.innerHTML)){
+    if(parseInt(house.innerHTML) >= 1){
+    houses.innerHTML = parseInt(houses.innerHTML) + 1;
+    house.innerHTML = parseInt(house.innerHTML) - 1;
+    invent.innerHTML = parseInt(invent.innerHTML) - 1;
+    tot.innerHTML = parseInt(tot.innerHTML) + 1;
+
+    if(city === "Nesbia"){
+    product.innerHTML = parseInt(product.innerHTML) + 2;
+  }
+
+    if(city === "Shenton"){
+    product.innerHTML = parseInt(product.innerHTML) + 1;
+  }
+
+    if(city === "RCB"){
+    product.innerHTML = parseInt(product.innerHTML) + 5;
+   }
+  }
+}
+}
+
+function constructNu(city){
+  var plot = document.getElementById("plots_"+city);
+  var gold = document.getElementById('gold');
+  var cost = document.getElementById("cost_"+city);
+  var houses = document.getElementById("nu_"+city);
+  var nus = document.getElementById("houses_"+city);
+  var product = document.getElementById('product_real');
+  var house = document.getElementById('nu_invent');
+  var invent = document.getElementById('inventory');
+  var tot = document.getElementById("tot_"+city);
+
+  if(parseInt(plot.innerHTML) > parseInt(houses.innerHTML)+parseInt(nus.innerHTML)){
+    if(parseInt(house.innerHTML) >= 1){
+    houses.innerHTML = parseInt(houses.innerHTML) + 1;
+    house.innerHTML = parseInt(house.innerHTML) - 1;
+    invent.innerHTML = parseInt(invent.innerHTML) - 1;
+    tot.innerHTML = parseInt(tot.innerHTML) + 1;
+
+    if(city === "Nesbia"){
+    product.innerHTML = parseInt(product.innerHTML) + 5;
+  }
+
+    if(city === "Shenton"){
+    product.innerHTML = parseInt(product.innerHTML) + 3;
+  }
+
+    if(city === "RCB"){
+    product.innerHTML = parseInt(product.innerHTML) + 8;
+   }
+  }
+}
+}
+
+function claim(ace){
+  //alert("ji");
+  var gold = document.getElementById('gold');
+  var stat = document.getElementById(ace);
+  var win = document.getElementById(ace+"_win");
+  var score = document.getElementById(ace+"_score");
+  var gift = document.getElementById(ace+"_gift");
+  var acc = document.getElementById('acc');
+  //alert("ji");
+
+  if(ace === "wealth"){
+    if(parseInt(win.innerHTML) <= parseInt(stat.innerHTML)){
+      if(parseInt(score.innerHTML) < 4){
+        //alert("ji");
+        win.innerHTML = Math.pow(parseInt(win.innerHTML), 2);
+        score.innerHTML = parseInt(score.innerHTML) + 1;
+        gold.innerHTML = parseInt(gold.innerHTML) + parseInt(gift.innerHTML);
+        gift.innerHTML = Math.floor(Math.pow(parseInt(gift.innerHTML), 1.3));
+        acc.innerHTML = parseInt(acc.innerHTML) + 1;
+      }
+    }
+  }
+
+  if(ace === "pay"){
+    if(parseInt(win.innerHTML) <= parseInt(stat.innerHTML)){
+      if(parseInt(score.innerHTML) < 4){
+        //alert("ji");
+        win.innerHTML = Math.pow(parseInt(win.innerHTML), 2);
+        score.innerHTML = parseInt(score.innerHTML) + 1;
+        gold.innerHTML = parseInt(gold.innerHTML) + parseInt(gift.innerHTML);
+        gift.innerHTML = Math.floor(Math.pow(parseInt(gift.innerHTML), 1.3));
+        acc.innerHTML = parseInt(acc.innerHTML) + 1;
+      }
+    }
+  }
+
+  if(ace === "sale"){
+    if(parseInt(win.innerHTML) <= parseInt(stat.innerHTML)){
+      if(parseInt(score.innerHTML) < 4){
+        //alert("ji");
+        win.innerHTML = Math.pow(parseInt(win.innerHTML), 2);
+        score.innerHTML = parseInt(score.innerHTML) + 1;
+        gold.innerHTML = parseInt(gold.innerHTML) + parseInt(gift.innerHTML);
+        gift.innerHTML = Math.floor(Math.pow(parseInt(gift.innerHTML), 1.3));
+        acc.innerHTML = parseInt(acc.innerHTML) + 1;
+      }
+    }
+  }
+  if(ace === "acc"){
+    if(parseInt(win.innerHTML) <= parseInt(stat.innerHTML)){
+      if(parseInt(score.innerHTML) < 4){
+        //alert("ji");
+        win.innerHTML = parseInt(win.innerHTML) + 4;
+        score.innerHTML = parseInt(score.innerHTML) + 1;
+        gold.innerHTML = parseInt(gold.innerHTML) + parseInt(gift.innerHTML);
+        gift.innerHTML = Math.floor(Math.pow(parseInt(gift.innerHTML), 1.3));
+        acc.innerHTML = parseInt(acc.innerHTML) + 1;
+      }
+    }
+  }
+  if(ace === "goldstone_invent"){
+    if(parseInt(win.innerHTML) <= parseInt(stat.innerHTML)){
+      if(parseInt(score.innerHTML) < 1){
+        //alert("ji");
+        score.innerHTML = parseInt(score.innerHTML) + 1;
+        gold.innerHTML = parseInt(gold.innerHTML) + parseInt(gift.innerHTML);
+        acc.innerHTML = parseInt(acc.innerHTML) + 1;
+      }
+    }
+  }
+}
+
+    </script>
+  </head>
+  <body>
+    <div id="container">
+      <div id="header">
+        <h1>The Gold Merchant</h1>
+      </div>
+      <div id="menu">
+        <ul>
+          <li><a target="_blank" href="html/index.html">My first webpage</a></li>
+          <li><a target="_blank" href="html/index4.html">How to tie a tie</a></li>
+          <li><a target="_blank" href="html/aquarium.html">The example page</a></li>
+          <li><a target="_blank" href="html/index6.html">A test page</a></li>
+          <li><a target="_blank" href="index2.html">Sources</a></li>
+        </ul>
+      </div>
+      <div id="main">
+        <div id="music">
+        <p>
+          <audio controls>
+           <source src="html/src/horse.mp3" type="audio/mpeg">
+         </audio>
+        </p>
+      </div>
+        <div id="pages">
+          <div id="loc">
+            <div id="audio">
+            <ul>
+            <li><a><span onclick="changePage('music');">show/hide audio</span></a></li>
+            <li><span id="music_stat">shown</span></li>
+          </div>
+          </ul>
+          <ul>
+            <li><a href="#items">Items</a></li>
+            <li><a href="#Inventory">Inventory</a></li>
+            <li><a href="#bank">Bank</a></li>
+            <li><a href="#Map">Map</a></li>
+            <li><a href="#warehouse">Warehouse</a></li>
+            <li><a href="#crafting">Crafting</a></li>
+            <li><a href="#mining">Rescources</a></li>
+            <li><a href="#realestate">Realestate</a></li>
+            <li><a href="#AS">Stats</a></li>
+          </ul>
+        </div>
+          <ul>
+            <li><a><span onmouseleave="changePageDes('leave');" onmouseover="changePageDes('items');" onclick="changePage('items');">Items</span></a></li>
+            <li><a><span onmouseleave="changePageDes('leave');" onmouseover="changePageDes('Inventory');" onclick="changePage('Inventory');">Inventory</span></a></li>
+            <li><a><span onmouseleave="changePageDes('leave');" onmouseover="changePageDes('bank');" onclick="changePage('bank');">Bank</span></a></li>
+            <li><a><span onmouseleave="changePageDes('leave');" onmouseover="changePageDes('Map');" onclick="changePage('Map');">Map</span></a></li>
+            <li><a><span onmouseleave="changePageDes('leave');" onmouseover="changePageDes('warehouse');" onclick="changePage('warehouse');">Warehouse</span></a></li>
+            <li><a><span onmouseleave="changePageDes('leave');" onmouseover="changePageDes('crafting');" onclick="changePage('crafting');">Crafting</span></a></li>
+            <li><a><span onmouseleave="changePageDes('leave');" onmouseover="changePageDes('mining');" onclick="changePage('mining');">Rescources</span></a></li>
+            <li><a><span onmouseleave="changePageDes('leave');" onmouseover="changePageDes('realestate');" onclick="changePage('realestate');">Realestate</span></a></li>
+            <li><a><span onmouseleave="changePageDes('leave');" onmouseover="changePageDes('AS');" onclick="changePage('AS');">Stats</span></a></li>
+          </ul>
+          <ul>
+            <li><span id="items_stat">shown</span></li>
+            <li><span id="Inventory_stat">shown</span></li>
+            <li><span id="bank_stat">shown</span></li>
+            <li><span id="Map_stat">shown</span></li>
+            <li><span id="warehouse_stat">shown</span></li>
+            <li><span id="crafting_stat">shown</span></li>
+            <li><span id="mining_stat">shown</span></li>
+            <li><span id="realestate_stat">shown</span></li>
+            <li><span id="AS_stat">shown</span></li>
+          </ul>
+          <ul>
+            <li>Press the yellow buttons to hide/show each element</li>
+          </ul>
+          <ul>
+            <li><span id="hover">Hover over the yellow buttons to get a description of each element</span></li>
+          </ul>
+          <ul>
+            <li>Press the green buttons to travel to parts of the page</li>
+          </ul>
+        </div>
+        <div id="items">
+        <h3>Items to buy and sell:</h3>
+        <div id="items1">
+          <ul>
+            <li>Wood</li>
+            <li>cost: <span id="wood_cost" >10</span></li>
+            <li>Inventory: <span id="wood_invent">0</span></li>
+            <li><a><span onclick="buy('wood');">buy</span></a></li>
+            <li><a><span onclick="buy15('wood');">buy 15</span></a></li>
+            <li><a><span onclick="sell('wood');">sell</span></a></li>
+            <li><a><span onclick="sellall('wood');">sell all</span></a></li>
+          </ul>
+          </div>
+          <div id="items2">
+            <ul>
+              <li>Stone</li>
+              <li>cost: <span id="stones_cost">20</span></li>
+              <li>Inventory: <span id="stones_invent">0</span></li>
+              <li><a><span onclick="buy('stones');">buy</span></a></li>
+              <li><a><span onclick="buy15('stones');">buy 15</span></a></li>
+              <li><a><span onclick="sell('stones');">sell</span></a></li>
+              <li><a><span onclick="sellall('stones');">sell all</span></a></li>
+            </ul>
+            </div>
+            <div id="items3">
+              <ul>
+                <li>Copper</li>
+                <li>cost: <span id="copper_cost">50</span></li>
+                <li>Inventory: <span id="copper_invent">0</span></li>
+                <li><a><span onclick="buy('copper');">buy</span></a></li>
+                <li><a><span onclick="buy15('copper');">buy 15</span></a></li>
+                <li><a><span onclick="sell('copper');">sell</span></a></li>
+                <li><a><span onclick="sellall('copper');">sell all</span></a></li>
+              </ul>
+              </div>
+              <div id="items4">
+                <ul>
+                  <li>Iron</li>
+                  <li>cost: <span id="iron_cost" >100</span></li>
+                  <li>Inventory: <span id="iron_invent">0</span></li>
+                  <li><a><span onclick="buy('iron');">buy</span></a></li>
+                  <li><a><span onclick="buy15('iron');">buy 15</span></a></li>
+                  <li><a><span onclick="sell('iron');">sell</span></a></li>
+                  <li><a><span onclick="sellall('iron');">sell all</span></a></li>
+                </ul>
+                </div>
+                <div id="items5">
+                  <ul>
+                    <li>Crystal</li>
+                    <li>cost: <span id="crystal_cost">500</span></li>
+                    <li>Inventory: <span id="crystal_invent">0</span></li>
+                    <li><a><span onclick="buy('crystal');">buy</span></a></li>
+                    <li><a><span onclick="buy15('crystal');">buy 15</span></a></li>
+                    <li><a><span onclick="sell('crystal');">sell</span></a></li>
+                    <li><a><span onclick="sellall('crystal');">sell all</span></a></li>
+                  </ul>
+                  </div>
+                  <div id="items6">
+                    <div id="ghide1">
+                    <ul>
+                      <li>Uranium</li>
+                      <li>cost: <span id="u_cost">1000</span></li>
+                      <li>Inventory: <span id="u_invent">0</span></li>
+                      <li><a><span onclick="buy('u');">buy</span></a></li>
+                      <li><a><span onclick="buy15('u');">buy 15</span></a></li>
+                      <li><a><span onclick="sell('u');">sell</span></a></li>
+                      <li><a><span onclick="sellall('u');">sell all</span></a></li>
+                    </ul>
+                    </div>
+                  </div>
+                </div>
+                  <div id="Inventory">
+                    <h3>Inventory status:</h3>
+                    <ul>
+                      <li>Gold: <span id="gold">0</span></li>
+                      <li>Items in Inventory: <span id="inventory">0</span>/15</li>
+                      <li>Location: <span id="location">Home</span></li>
+                      <li>Day <span id="daycount">0</span>, <span id="hourcount">0</span>:00</li>
+                    </ul>
+                    <ul>
+                        <li>The Goldstone (Doesn't take inventory space)</li>
+                        <li>cost: <span id="goldstone_cost">1000000000</span> (1 billion)</li>
+                        <li>Inventory: <span id="goldstone_invent">0</span></li>
+                        <li><a><span onclick="buy('goldstone');">buy</span></a></li>
+                      </ul>
+                      <ul>
+                        <li><span id="gamewin">To start the game, choose a difficulty</span></li>
+                      </ul>
+                        <div id="gameselect">
+                      <ul>
+                        <li><a><span onmouseleave="Changedes('leave');" onmouseover="Changedes('insta')" onclick="start('insta');">Insta win</span></a></li>
+                        <li><a><span onmouseleave="Changedes('leave');" onmouseover="Changedes('begginer')" onclick="start('begginer');">Begginer</span></a></li>
+                        <li><a><span onmouseleave="Changedes('leave');" onmouseover="Changedes('easy')" onclick="start('easy');">Easy</span></a></li>
+                        <li><a><span onmouseleave="Changedes('leave');" onmouseover="Changedes('medium')" onclick="start('medium');">Medium</span></a></li>
+                        <li><a><span onmouseleave="Changedes('leave');" onmouseover="Changedes('hard')" onclick="start('hard');">Hard</span></a></li>
+                        <li><a><span onmouseleave="Changedes('leave');" onmouseover="Changedes('impossible')" onclick="start('impossible');">Impossible</span></a></li>
+                        <li><a><span onmouseleave="Changedes('leave');" onmouseover="Changedes('squareone')" onclick="start('squareone');">Square one</span></a></li>
+                        <li><a><span onmouseleave="Changedes('leave');" onmouseover="Changedes('dirt')" onclick="start('dirt');">Dirt poor</span></a></li>
+                      </ul>
+                       </div>
+                     </div>
+
+
+
+                      <div id="bank">
+                      <h3>Bank:</h3>
+                      <ul>
+                        <li>Money owed: <span id="lend">0</span></li>
+                        <li>Intrest rate: <span id="intrest">0</span></li>
+                      </ul>
+                      <ul>
+                        <li><a><span onclick="pay('1')">Pay 1 gold</span></a></li>
+                        <li><a><span onclick="pay('10')">Pay 10 gold</span></a></li>
+                        <li><a><span onclick="pay('100')">Pay 100 gold</span></a></li>
+                        <li><a><span onclick="pay('1000')">Pay 1000 gold</span></a></li>
+                        <li><a><span onclick="pay('10000')">Pay 10000 gold</span></a></li>
+                      </ul>
+                      <ul>
+                        <li><a><span onclick="loan('100')">loan 100 gold</span></a></li>
+                        <li><a><span onclick="loan('1000')">loan 1000 gold</span></a></li>
+                        <li><a><span onclick="loan('10000')">loan 10000 gold</span></a></li>
+                      </ul>
+                    </div>
+                    <div id="Map">
+                    <h3>Map:</h3>
+                    <ul>
+                      <p>Stock Market: The random stock market has fluxuating prices <a><span onclick="changelocation('stocks');">Go</span></a></p>
+                      <p>Nesbia: The capital of Balthus, home to you and standard prices <a><span onclick="changelocation('Nesbia');">Go</span></a></p>
+                      <p>Iron island: The offshore mining colony rich in iron and copper <a><span onclick="changelocation('ironIsland');">Go</span></a></p>
+                      <p>Shenton: This remote town is full of lush woodlands <a><span onclick="changelocation('shenton');">Go</span></a></p>
+                      <p>Rockcrop Bay: This coastal shipping port has varying prices and a lot of stone <a><span onclick="changelocation('rockCropBay');">Go</span></a></p>
+                      <p>Funkit Diamond Mine: This mine is rich in precious minerals such as crystal <a><span onclick="changelocation('Funkit');">Go</span></a></p>
+                      <div id="ghide5">
+                      <p>Dapton: A small town in the middle of the desert, so small that it's not on the map <a><span onclick="changelocation('Dap');">Go</span></a></p>
+                      <img src="Map.jpg">
+                      </div>
+                      <div id="ghide0">
+                        <img src="Maps.jpg">
+                      </div>
+                    </ul>
+                  </div>
+                  <div id="warehouse">
+                    <h3>Warehouse:</h3>
+                    <ul>
+                      <li>Wood: <span id="wood_ware">0</span></li>
+                      <li><a><span onclick="store('wood');">Deposit</span></a></li>
+                      <li><a><span onclick="store15('wood');">Deposit 15</span></a></li>
+                      <li><a><span onclick="carry('wood');">Withdraw</span></a></li>
+                      <li><a><span onclick="carry15('wood');">Withdraw 15</span></a></li>
+                    </ul>
+                    <ul>
+                      <li>Stones: <span id="stones_ware">0</span></li>
+                      <li><a><span onclick="store('stones');">Deposit</span></a></li>
+                      <li><a><span onclick="store15('stones');">Deposit 15</span></a></li>
+                      <li><a><span onclick="carry('stones');">Withdraw</span></a></li>
+                      <li><a><span onclick="carry15('stones');">Withdraw 15</span></a></li>
+                    </ul>
+                    <ul>
+                      <li>Copper: <span id="copper_ware">0</span></li>
+                      <li><a><span onclick="store('copper');">Deposit</span></a></li>
+                      <li><a><span onclick="store15('copper');">Deposit 15</span></a></li>
+                      <li><a><span onclick="carry('copper');">Withdraw</span></a></li>
+                      <li><a><span onclick="carry15('copper');">Withdraw 15</span></a></li>
+                    </ul>
+                    <ul>
+                      <li>Iron: <span id="iron_ware">0</span></li>
+                      <li><a><span onclick="store('iron');">Deposit</span></a></li>
+                      <li><a><span onclick="store15('iron');">Deposit 15</span></a></li>
+                      <li><a><span onclick="carry('iron');">Withdraw</span></a></li>
+                      <li><a><span onclick="carry15('iron');">Withdraw 15</span></a></li>
+                    </ul>
+                    <ul>
+                      <li>Crystal: <span id="crystal_ware">0</span></li>
+                      <li><a><span onclick="store('crystal');">Deposit</span></a></li>
+                      <li><a><span onclick="store15('crystal');">Deposit 15</span></a></li>
+                      <li><a><span onclick="carry('crystal');">Withdraw</span></a></li>
+                      <li><a><span onclick="carry15('crystal');">Withdraw 15</span></a></li>
+                    </ul>
+                    <ul>
+                      <li>Steel: <span id="steel_ware">0</span></li>
+                      <li><a><span onclick="store('steel');">Deposit</span></a></li>
+                      <li><a><span onclick="store15('steel');">Deposit 15</span></a></li>
+                      <li><a><span onclick="carry('steel');">Withdraw</span></a></li>
+                      <li><a><span onclick="carry15('steel');">Withdraw 15</span></a></li>
+                    </ul>
+                    <ul>
+                      <li>Bronze: <span id="bronze_ware">0</span></li>
+                      <li><a><span onclick="store('bronze');">Deposit</span></a></li>
+                      <li><a><span onclick="store15('bronze');">Deposit 15</span></a></li>
+                      <li><a><span onclick="carry('bronze');">Withdraw</span></a></li>
+                      <li><a><span onclick="carry15('bronze');">Withdraw 15</span></a></li>
+                    </ul>
+                    <ul>
+                      <li>Tools: <span id="tool_ware">0</span></li>
+                      <li><a><span onclick="store('tool');">Deposit</span></a></li>
+                      <li><a><span onclick="store15('tool');">Deposit 15</span></a></li>
+                      <li><a><span onclick="carry('tool');">Withdraw</span></a></li>
+                      <li><a><span onclick="carry15('tool');">Withdraw 15</span></a></li>
+                    </ul>
+                    <div id="ghide2">
+                    <ul>
+                      <li>Uranium: <span id="u_ware">0</span></li>
+                      <li><a><span onclick="store('u');">Deposit</span></a></li>
+                      <li><a><span onclick="store15('u');">Deposit 15</span></a></li>
+                      <li><a><span onclick="carry('u');">Withdraw</span></a></li>
+                      <li><a><span onclick="carry15('u');">Withdraw 15</span></a></li>
+                    </ul>
+                  </div>
+                    <ul>
+                      <li>Warehouse storage: <span id="inventory1">0</span>/<span id="warehouses">0</span></li>
+                      <li><a><span onclick="expand('warehouse')">Add more storage</span></a> Cost: <span id="WC">25</span></li>
+                    </ul>
+                  </div>
+                  <div id="crafting">
+                    <h3>Crafting:</h3>
+                    <ul>
+                      <li>Steel:</li>
+                      <li>Copper: 1</li>
+                      <li>Iron: 4</li>
+                      <li>Crystal: 3</li>
+                      <li>Inventory: <span id="steel_invent">0</span></li>
+                      <li><a><span onclick="forge('steel');">Forge</span></a></li>
+                      <li>Cost: <span id="steel_cost">2500</span></li>
+                      <li><a><span onclick="sell('steel');">sell</span></a></li>
+                    </ul>
+                    <ul>
+                      <li>Bronze:</li>
+                      <li>Copper: 4</li>
+                      <li>Iron: 3</li>
+                      <li>Crystal: 1</li>
+                      <li>Inventory: <span id="bronze_invent">0</span></li>
+                      <li><a><span onclick="forge('bronze');">Forge</span></a></li>
+                      <li>Cost: <span id="bronze_cost">1020</span></li>
+                      <li><a><span onclick="sell('bronze');">sell</span></a></li>
+                    </ul>
+                    <ul>
+                      <li>Tool kit:</li>
+                      <li>Wood: 5</li>
+                      <li>Stones: 3</li>
+                      <li>Copper: 2</li>
+                      <li>Inventory: <span id="tool_invent">0</span></li>
+                      <li><a><span onclick="forge('tool');">Craft</span></a></li>
+                      <li>Cost: <span id="tool_cost">210</span></li>
+                      <li><a><span onclick="sell('tool');">sell</span></a></li>
+                    </ul>
+                    <ul>
+                      <li>Furniture:</li>
+                      <li>Wood: 6</li>
+                      <li>Stones: 4</li>
+                      <li>Iron: 1</li>
+                      <li>Inventory: <span id="furn_invent">0</span></li>
+                      <li><a><span onclick="forge('furn');">Craft</span></a></li>
+                      <li>Cost: <span id="furn_cost">300</span></li>
+                      <li><a><span onclick="sell('furn');">sell</span></a></li>
+                    </ul>
+                    <ul>
+                      <li>House:</li>
+                      <li>Wood: 20</li>
+                      <li>Stones: 20</li>
+                      <li>Iron: 10</li>
+                      <li>Inventory: <span id="house_invent">0</span></li>
+                      <li><a><span onclick="forge('house');">build</span></a></li>
+                      <li>Cost: <span id="house_cost">1700</span></li>
+                      <li><a><span onclick="sell('house');">sell</span></a></li>
+                    </ul>
+                    <div id="ghide3">
+                    <ul>
+                      <li>Nuculear reactor:</li>
+                      <li>Iron: 27</li>
+                      <li>Crystal: 6</li>
+                      <li>Uranium: 5</li>
+                      <li>Inventory: <span id="nu_invent">0</span></li>
+                      <li><a><span onclick="forge('nu');">build</span></a></li>
+                      <li>Cost: <span id="nu_cost">12500</span></li>
+                      <li><a><span onclick="sell('nu');">sell</span></a></li>
+                    </ul>
+                  </div>
+                </div>
+                  <div id="mining">
+                    <h3>Resource collection:</h3>
+                    <ul>
+                      <li>Loggerys: <span id="loggery_amount">0</span></li>
+                      <li>Productivity: <span id="loggery_product">0</span> logs/day</li>
+                      <li>Bronze: 1  Tools: 1</li>
+                      <li><a><span onclick="build('loggery');">Construct</span></a></li>
+                    </ul>
+                    <ul>
+                     <li>Quarries: <span id="quarry_amount">0</span></li>
+                     <li>Productivity: <span id="quarry_product">0</span> Stones/day</li>
+                     <li>Steel: 1  Tools: 2</li>
+                     <li><a><span onclick="build('quarry');">Construct</span></a></li>
+                    </ul>
+                    <ul>
+                     <li>Copper mines: <span id="cumines_amount">0</span></li>
+                     <li>Productivity: <span id="cumines_product">0</span> Nuggets/day</li>
+                     <li>Steel: 2  Tools: 3</li>
+                     <li><a><span onclick="build('cumines');">Construct</span></a></li>
+                    </ul>
+                    <ul>
+                     <li>Iron mines: <span id="femines_amount">0</span></li>
+                     <li>Productivity: <span id="femines_product">0</span> Ingots/day</li>
+                     <li>Steel: 5  Tools: 3</li>
+                     <li><a><span onclick="build('femines');">Construct</span></a></li>
+                    </ul>
+                    <ul>
+                     <li>Crystal mines: <span id="Cmines_amount">0</span></li>
+                     <li>Productivity: <span id="Cmines_product">0</span> Gems/day</li>
+                     <li>Bronze: 3  Steel: 7  Tools: 4</li>
+                     <li><a><span onclick="build('Cmines');">Construct</span></a></li>
+                    </ul>
+                    <div id="ghide4">
+                    <ul>
+                     <li>Uranium mines: <span id="Umines_amount">0</span></li>
+                     <li>Productivity: <span id="Umines_product">0</span> rocks/day</li>
+                     <li>Bronze: 6  Steel: 10  Tools: 5</li>
+                     <li><a><span onclick="build('Umines');">Construct</span></a></li>
+                    </ul>
+                  </div>
+                </div>
+                  <div id="realestate">
+                    <h3>Realestate:</h3>
+                    <p>(plots don't count as items)</p>
+                    <ul>
+                      <li>Nes.</li>
+                      <li>Cost: <span id="cost_Nesbia">150</span></li>
+                      <li>Plots: <span id="plots_Nesbia">0</span></li>
+                      <li>Total: <span id="tot_Nesbia">0</span></li>
+                      <li>Houses: <span id="houses_Nesbia">0</span></li>
+                      <li>Reactors: <span id="nu_Nesbia">0</span></li>
+                      <li><a><span onclick="plot('Nesbia');">Buy plot</span></a></li>
+                      <li><a><span onclick="plotX('Nesbia');">Sell plot</span></a></li>
+                      <li><a><span onclick="construct('Nesbia');">build house</span></a></li>
+                      <div id="ghide6">
+                      <li><a><span onclick="constructNu('Nesbia');">build reactor</span></a></li>
+                      </div>
+                    </ul>
+                    <ul>
+                      <li>Shen.</li>
+                      <li>Cost: <span id="cost_Shenton">90</span></li>
+                      <li>Plots: <span id="plots_Shenton">0</span></li>
+                      <li>Total: <span id="tot_Shenton">0</span></li>
+                      <li>Houses: <span id="houses_Shenton">0</span></li>
+                      <li>Reactors: <span id="nu_Shenton">0</span></li>
+                      <li><a><span onclick="plot('Shenton');">Buy plot</span></a></li>
+                      <li><a><span onclick="plotX('Shenton');">Sell plot</span></a></li>
+                      <li><a><span onclick="construct('Shenton');">build house</span></a></li>
+                      <div id="ghide7">
+                      <li><a><span onclick="constructNu('Shenton');">build reactor</span></a></li>
+                      </div>
+                    </ul>
+                    <ul>
+                      <li>RCB</li>
+                      <li>Cost: <span id="cost_RCB">275</span></li>
+                      <li>Plots: <span id="plots_RCB">0</span></li>
+                      <li>Total: <span id="tot_RCB">0</span></li>
+                      <li>Houses: <span id="houses_RCB">0</span></li>
+                      <li>Reactors: <span id="nu_RCB">0</span></li>
+                      <li><a><span onclick="plot('RCB');">Buy plot</span></a></li>
+                      <li><a><span onclick="plotX('RCB');">Sell plot</span></a></li>
+                      <li><a><span onclick="construct('RCB');">build house</span></a></li>
+                      <div id="ghide8">
+                      <li><a><span onclick="constructNu('RCB');">build reactor</span></a></li>
+                    </div>
+                    </ul>
+                    <ul>
+                      <li>Productivity: <span id="product_real">0</span> gold/day</li>
+                    </ul>
+                  </div>
+                  <div id="AS">
+                   <h3>Stats:</h3>
+                   <ul>
+                     <li>Total paid back to the bank: <span id="pay">0</span></li>
+                     <li>Total gold earned: <span id="wealth">0</span></li>
+                     <li>Total worth of items sold: <span id="sale">0</span></li>
+                   </ul>
+                   <ul>
+                     <li>Acheivements completed: <span id="acc">0</span>/16</li>
+                   </ul>
+                   <h3>Acheivements (rewards don't count to stats):</h3>
+                   <ul>
+                     <li>The 0.1%: earn <span id="wealth_win">10</span> gold (level <span id="wealth_score">0</span>/4) reward: <span id="wealth_gift">100</span> gold <a><span onclick="claim('wealth');">Claim</span></a></li>
+                   </ul>
+                   <ul>
+                     <li>Break the bank: Repay <span id="pay_win">10</span> gold after getting loans (level <span id="pay_score">0</span>/4) reward: <span id="pay_gift">100</span> gold <a><span onclick="claim('pay');">Claim</span></a></li>
+                   </ul>
+                   <ul>
+                     <li>Tradesman: Sell <span id="sale_win">10</span> gold worth of items (level <span id="sale_score">0</span>/4) reward: <span id="sale_gift">100</span> gold <a><span onclick="claim('sale');">Claim</span></a></li>
+                   </ul>
+                   <ul>
+                     <li>Merchant: Buy <span id="goldstone_invent_win">1</span> (the) goldstone (level <span id="goldstone_invent_score">0</span>/1) reward: <span id="goldstone_invent_gift">100</span> gold <a><span onclick="claim('goldstone_invent');">Claim</span></a></li>
+                   </ul>
+                   <ul>
+                     <li>Complesionist: Complete <span id="acc_win">3</span> acheivements (level <span id="acc_score">0</span>/3) reward: <span id="acc_gift">100</span> gold <a><span onclick="claim('acc');">Claim</span></a></li>
+                   </ul>
+                   <ul>
+                     <li><a href="#container">Back to the top</a></li>
+                   </ul>
+                 </div>
+        </div>
+      </div>
+  </body>
+</html>

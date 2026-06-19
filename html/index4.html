@@ -1,0 +1,133 @@
+<html>
+  <head>
+    <title>How to tie ties</title>
+    <style>
+
+      body {
+        margin: 0px;
+        background-color: black;
+      }
+
+      #container {
+        margin: auto;
+        width: 900px;
+        background-color: black;
+        font-family: avenir, sans-serif;
+      }
+
+      #container #header {
+        background-color: #600;
+        padding: 10px;
+        color: white;
+        border: 10px solid #600;
+        border-bottom-right-radius: 10px;
+        border-bottom-left-radius: 10px;
+      }
+
+      #container #header h1 {
+        font-weight: 100;
+        text-shadow: 3px 3px 3px #777;
+      }
+
+      #container #menu {
+        color: #777;
+      }
+
+      #container #menu ul {
+        list-style: none;
+        padding: 10px
+      }
+
+      #container #menu li {
+        display: inline;
+        padding: -10px;
+        margin-right: 5px;
+      }
+
+      #container #menu a {
+        color: #aaa;
+        text-decoration: none;
+        padding: 10px;
+        background-color: #333;
+        border: 10px solid #333;
+        border-radius: 10px;
+      }
+
+      #container #menu a:hover {
+        background-color: #aaa;
+        color: #333;
+        border: 10px solid #aaa;
+        border-radius: 10px;
+        text-shadow: 1px 1px 1px #111;
+      }
+
+      #container #main {
+        background-color: white;
+        padding: 20px;
+        border: 10px solid white;
+        border-radius: 10px;
+      }
+
+      #container #main #gallery {
+        width: 250px;
+        height: 250px;
+        border: 5px solid #666;
+        border-radius: 5px;
+        float: left;
+        margin-right: 20px;
+      }
+
+      #container #main #gallery img {
+        width: 250px;
+        height: 250px;
+      }
+
+    </style>
+    <script>
+      function changePicture(ourVariable){
+        var o = document.getElementById('changeThis');
+        var p = document.getElementById('changeText');
+        o.innerHTML = "Hey, I just changed the page " + p.innerHTML;
+
+      }
+      function countEthans(){
+        var current = document.getElementById('count');
+        currentNum = parseInt(current.innerHTML);
+
+        if(currentNum >= 100){
+          current.innerHTML = currentNum + 2;
+        }else{
+          current.innerHTML = currentNum + 1;
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="container">
+      <div id="header">
+        <h1>Our Webpage</h1>
+      </div>
+      <div id="menu">
+        <ul>
+          <li><a href="#" onclick="changePicture('to something awesome!');">Home</a></li>
+          <li><a href="../index3.html">About</a></li>
+          <li><a href="../index2.html">Stuff</a></li>
+        </ul>
+      </div>
+      <div id="main">
+        <p id="changeThis">This is our website about stuff and things.</p>
+        <div id="gallery">
+          <img src="src/picture.jpg" />
+        </div>
+        <div id="gallery">
+          <img src="src/balthus.jpg" />
+        </div>
+        <div id="gallery">
+          <img src="src/ties.jpg" />
+        </div>
+        <p id="changeText">And that is how to tie a good tie.</p>
+        <p>Number of <span onclick="countEthans();">Ethans</span> in the class: <span id="count">0</span></p>
+      </div>
+    </div>
+  </body>
+</html>

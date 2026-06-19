@@ -1,0 +1,3 @@
+### Reflection Task 1 Y9 2017 (Oliver Walters)
+
+During this assessment task I think I have done very well in doing most of the tasks I have required to do. For the Html task I think I have excelled in class by creating 2278 lines of code all for a very well working website that does tons of different things. In class I have also helped a lot by giving other people sections of my code (as i know of, 5 people have parts of my code) and helping them understand it. For the web research task, I think I could've added more detail and have more sources than just Wikipedia pages and for the overall task, I think I should be more patient with the code and persevere by trying to fix it by myself instead of asking the teacher.

@@ -1,0 +1,144 @@
+<html>
+  <head>
+    <style>
+      body {
+        margin: 0px;
+        background-color: black;
+      }
+
+      #container {
+        margin: auto;
+        width: 900px;
+        background-color: black;
+        font-family: avenir, sans-serif;
+      }
+
+      #container #header {
+        background-color: #600;
+        padding: 10px;
+        color: white;
+        border: 10px solid #600;
+        border-bottom-right-radius: 10px;
+        border-bottom-left-radius: 10px;
+      }
+
+      #container #header h1 {
+        font-weight: 100;
+        text-shadow: 3px 3px 3px #777;
+      }
+
+      #container #menu {
+        color: #777;
+      }
+
+      #container #menu ul {
+        list-style: none;
+        padding: 10px
+      }
+
+      #container #menu li {
+        display: inline;
+        padding: -10px;
+        margin-right: 5px;
+      }
+
+      #container #menu a {
+        color: #aaa;
+        text-decoration: none;
+        padding: 10px;
+        background-color: #333;
+        border: 10px solid #333;
+        border-radius: 10px;
+      }
+
+      #container #menu a:hover {
+        background-color: #aaa;
+        color: #333;
+        border: 10px solid #aaa;
+        border-radius: 10px;
+        text-shadow: 1px 1px 1px #111;
+      }
+
+      #container #main {
+        background-color: white;
+        padding: 20px;
+        border: 10px solid white;
+        border-radius: 10px;
+      }
+
+      #container #main #gallery {
+        width: 250px;
+        height: 250px;
+        border: 5px solid #666;
+        border-radius: 5px;
+        float: left;
+        margin-right: 20px;
+      }
+
+      #container #main #gallery img {
+        width: 250px;
+        height: 250px;
+      }
+    </style>
+    <script>
+      function buy(item){
+        var gold = document.getElementById('gold');
+        var cost = document.getElementById(item+"_cost").innerHTML;
+        var invent = document.getElementById(item);
+
+        if(parseInt(gold.innerHTML) >= parseInt(cost)){
+          gold.innerHTML = parseInt(gold.innerHTML) - parseInt(cost);
+          invent.innerHTML = parseInt(invent.innerHTML) + 1;
+        }
+      }
+
+      function sell(item){
+        var gold = document.getElementById('gold');
+        var cost = document.getElementById(item+"_cost").innerHTML;
+        var invent = document.getElementById(item);
+
+        if(parseInt(invent.innerHTML) >= 1){
+          gold.innerHTML = parseInt(gold.innerHTML) + parseInt(cost);
+          invent.innerHTML = parseInt(invent.innerHTML) - 1;
+        }
+      }
+
+      function getRandom(addToBasePrice, basePrice){
+        return Math.floor((Math.random() * addToBasePrice) + basePrice)
+      }
+
+      function changeLocation(city){
+
+        var stones = document.getElementById('stones_cost');
+        var bones = document.getElementById('bones_cost');
+
+        if(city === "steveland"){
+          stones.innerHTML =  getRandom(10, 20);
+        }
+
+      }
+
+    </script>
+  </head>
+  <body>
+    <div id="container">
+      <div id="header">
+        <h1>Our Webpage</h1>
+      </div>
+      <div id="menu">
+        <ul>
+          <li><a href="#" onclick="changePicture('to something awesome!');">Home</a></li>
+          <li><a href="index3.html">About</a></li>
+          <li><a href="index2.html">Stuff</a></li>
+        </ul>
+      </div>
+      <div id="main">
+        <p><span onclick="changeLocation('steveland');">Change location</span></p>
+        <p>Gold: <span id="gold">100</span></p>
+        <p>Stones: $<span id="stones_cost">20</span> <button onclick="buy('stones');">Buy</button> Inventory: <span id="stones">0</span> <button onclick="sell('stones');">Sell</button></p>
+        <p>Bones: $<span id="bones_cost" onclick="buy('bones');">20</span> Inventory: <span id="bones">0</span></p>
+        <p>Drones:</p>
+      </div>
+    </div>
+  </body>
+</html>
